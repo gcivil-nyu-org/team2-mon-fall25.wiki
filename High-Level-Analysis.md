@@ -1,3 +1,7 @@
+# High Level Context Diagram
+<img width="812" height="939" alt="image" src="https://github.com/user-attachments/assets/c250334b-4546-4b0a-85b1-1453ad56a623" />
+
+
 # User Personas
 ## Student/Team Member
 Students and team members are individuals who participate in collaborative projects or coursework and need a platform to coordinate their work. They can register on the platform and join workspaces assigned to them by teachers or team leaders.
