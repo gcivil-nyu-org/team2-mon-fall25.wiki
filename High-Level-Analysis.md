@@ -96,7 +96,7 @@ Teachers and team leads can create, pin, and manage announcements on the message
 - As a teacher/team lead, I want to edit my announcements so that I can correct errors or update information.
 - As a teacher/team lead, I want to delete outdated announcements so that the message board stays current and relevant.
 
-## Epic 9: Create and Manage Workspace - Teacher/Team Lead
+## Create and Manage Workspace - Teacher/Team Lead
 Teachers and team leads can create new workspaces for classes or projects, configure workspace settings, invite and manage members, and maintain workspace organization. This includes renaming workspaces, adding or removing members, and archiving or deleting completed projects.
 - As a teacher/team lead, I want to create a workspace for my class or team so that I can establish a collaborative environment.
 - As a teacher/team lead, I want to invite members to my workspace so that the right people have access to collaborate.
