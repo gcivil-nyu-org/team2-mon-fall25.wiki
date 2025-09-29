@@ -16,14 +16,14 @@ Administrators post system-wide announcements about maintenance or policy update
 Administrators access audit logs to track activities and investigate issues, maintaining accountability. They view system-wide analytics on adoption, engagement, and performance at all levels. When technical issues arise, they provide support and resolve platform concerns, ensuring CollabDesk remains reliable and secure.
 
 # Epics
-## Epic 1: Join and View Workspace - Student/Team Member
+## Join and View Workspace - Student/Team Member
 Students and team members can join workspaces they are invited to or assigned to. They can view workspace details, browse available resources, and navigate through different sections of their workspace to stay informed about team activities and project updates.
 - As a student/team member, I want to view workspaces I am assigned to so that I can see which teams or classes I belong to.
 - As a student/team member, I want to join a workspace by invitation or request so that I can start collaborating with my team.
 - As a student/team member, I want to navigate through different workspace sections (notes, resources, tasks, calendar) so that I can access all project materials efficiently.
 - As a student/team member, I want to view workspace members and their roles so that I know who I am collaborating with.
 
-## Epic 2: Collaborate on Notes - Student/Team Member & Teacher/Team Lead
+## Collaborate on Notes - Student/Team Member & Teacher/Team Lead
 Users can create, edit, and collaborate on notes in real-time within their workspace. Notes can be personal or shared with the team, allowing for seamless documentation of ideas, meeting minutes, lecture content, and project planning. Users can organize notes with tags and folders for easy retrieval.
 - As a student/team member, I want to create personal notes so that I can document my own ideas and learning.
 - As a student/team member, I want to co-edit shared notes in real-time with my team so that we can collaborate seamlessly during meetings.
@@ -32,7 +32,7 @@ Users can create, edit, and collaborate on notes in real-time within their works
 - As a teacher/team lead, I want to organize notes into folders and categories so that content is structured and easy to find.
 - As a student/team member, I want to search for notes by keyword or tag so that I can quickly find relevant information.
 
-## Epic 3: Share Resources - Student/Team Member & Teacher/Team Lead
+## Share Resources - Student/Team Member & Teacher/Team Lead
 Users can upload, organize, and share various types of resources including documents, files, links, presentations, and other materials. Resources can be tagged, filtered, and pinned for quick access. This centralizes all project materials in one location for the entire team.
 - As a student/team member, I want to upload my own documents and files so that I can share my contributions with the team.
 - As a student/team member, I want to view shared resources within my workspace so that I can access all project materials.
@@ -42,7 +42,7 @@ Users can upload, organize, and share various types of resources including docum
 - As a teacher/team lead, I want to pin important documents so that they are highly visible to all members.
 - As a teacher/team lead, I want to update or delete outdated materials so that the workspace remains clean and current.
 
-## Epic 4: Chat & Message - Student/Team Member & Teacher/Team Lead
+## Chat & Message - Student/Team Member & Teacher/Team Lead
 Users can communicate through real-time chat and message boards within their workspace. Message boards support threaded discussions, reactions, and replies, creating an organized communication channel for announcements, questions, and general team conversation.
 - As a student/team member, I want to post messages to my team's message board so that I can share updates and ask questions.
 - As a student/team member, I want to read, search, and reply to messages within my workspace so that I can follow discussions.
@@ -52,7 +52,7 @@ Users can communicate through real-time chat and message boards within their wor
 - As a teacher/team lead, I want to delete inappropriate messages within my workspace so that the environment remains professional.
 - As a teacher/team lead, I want to search all messages within my workspace so that I can find important information quickly.
 
-## Epic 5: Manage Tasks - Student/Team Member & Teacher/Team Lead
+## Manage Tasks - Student/Team Member & Teacher/Team Lead
 Users can create, assign, and track tasks using a Kanban board interface. Tasks can have dependencies, priorities, and progress tracking. This feature helps teams coordinate work, meet deadlines, and maintain accountability for project deliverables.
 - As a student/team member, I want to create personal tasks so that I can manage my own workload.
 - As a student/team member, I want to view tasks assigned to me so that I know what I need to complete.
@@ -63,7 +63,7 @@ Users can create, assign, and track tasks using a Kanban board interface. Tasks 
 - As a teacher/team lead, I want to define task dependencies so that timelines are maintained and work flows logically.
 - As a teacher/team lead, I want to provide feedback on tasks so that I can guide performance and ensure quality work.
 
-## Epic 6: Schedule Meetings - Student/Team Member & Teacher/Team Lead
+## Schedule Meetings - Student/Team Member & Teacher/Team Lead
 Users can manage availability slots, create events with RSVP tracking, and coordinate group meetings. The calendar feature allows teams to find common meeting times, schedule office hours, and organize project milestones with clear agendas and participant lists.
 - As a student/team member, I want to add and update my availability slots so that my team knows when I am free.
 - As a student/team member, I want to propose group events with RSVP so that I can schedule meetings with my peers.
@@ -74,7 +74,7 @@ Users can manage availability slots, create events with RSVP tracking, and coord
 - As a teacher/team lead, I want to view team members' availability so that I can find optimal meeting times.
 - As a teacher/team lead, I want to review RSVP summaries so that I can track overall participation and plan accordingly.
 
-## Epic 7: Use AI Assistance - Student/Team Member & Teacher/Team Lead
+## Use AI Assistance - Student/Team Member & Teacher/Team Lead
 Users can leverage AI features for summarizing notes, generating study plans, brainstorming ideas, and creating action items. AI assistance accelerates decision-making, helps with organization, and provides intelligent prompts to enhance productivity and learning.
 - As a student/team member, I want to generate quick summaries from my notes so that I can review key points efficiently.
 - As a student/team member, I want AI to suggest micro-tasks for self-study so that I can plan my learning effectively.
@@ -85,7 +85,7 @@ Users can leverage AI features for summarizing notes, generating study plans, br
 - As a teacher/team lead, I want to generate brainstorming prompts for group ideation sessions so that collaborative creativity is facilitated.
 - As a teacher/team lead, I want to create custom AI summary templates for repeated use so that consistent summaries can be produced quickly.
 
-## Epic 8: Post Announcements - Teacher/Team Lead
+## Post Announcements - Teacher/Team Lead
 Teachers and team leads can create, pin, and manage announcements on the message board. Announcements are highlighted to ensure visibility and can be used to communicate important updates, deadlines, policy changes, or critical information to all workspace members.
 - As a teacher/team lead, I want to post announcements to my workspace message board so that important information is shared with everyone.
 - As a teacher/team lead, I want to pin announcements at the top of the feed so that critical messages remain visible.
@@ -102,7 +102,7 @@ Teachers and team leads can create new workspaces for classes or projects, confi
 - As a teacher/team lead, I want to configure workspace settings and permissions so that collaboration rules are clear.
 - As a teacher/team lead, I want to delete workspaces that I manage when projects are complete so that only active ones remain.
 
-## Epic 10: System Moderation & Governance - Admin
+## System Moderation & Governance - Admin
 Administrators oversee the entire platform, ensuring compliance, security, and proper system functioning. They can create and manage users, groups, and workspaces across the system, moderate content, manage permissions, review audit logs, and enforce community policies to maintain a safe and productive environment.
 - As an admin, I want to create and manage users, groups, and workspaces across the system so that organizational needs are supported.
 - As an admin, I want to view all workspaces, messages, and content system-wide so that I can monitor platform health and compliance.
