@@ -1,3 +1,3 @@
 # High Level Design
 ## Schedule Meetings
-<img alt="zenuml (1)" src="https://github.com/user-attachments/assets/8de316cd-a9d0-45da-b561-0bcc6dbe18e5" />
+![zenuml](https://github.com/user-attachments/assets/18c2466a-8b20-4455-a31f-ff0838eba9b9)
