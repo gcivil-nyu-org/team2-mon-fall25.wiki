@@ -1,3 +1,3 @@
 # High Level Design
 ## Schedule Meetings
-<img width="571" height="720" alt="zenuml_720" src="https://github.com/user-attachments/assets/f0344259-69bc-4391-9694-1914b92d5abf" />
+![Calendar Diagram](https://app.zenuml.com?id=item-Bg3ZfTjU9k&share-token=90b02ce366db215e0343d42e50026982&v=a989914746adf4a10474695f7b326c11)
