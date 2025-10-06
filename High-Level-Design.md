@@ -1,3 +1,3 @@
 # High Level Design
 ## Schedule Meetings
-![zenuml](https://github.com/user-attachments/assets/18c2466a-8b20-4455-a31f-ff0838eba9b9)
+![UML_Calendar](https://github.com/user-attachments/assets/6087a17a-9ac8-4ae5-8352-3856a04f5e6b)
