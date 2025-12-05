@@ -14,7 +14,7 @@
 3.  **User Confirms Booking**:
     *   User clicks on one of the recommended time slots (Slot).
     *   Triggers the [`schedule(slot)`](https://github.com/gcivil-nyu-org/team2-mon-fall25/blob/5e8c85db9bfd0877bf86b3aeb010bf1477b4b231/frontend/src/components/modals/SmartScheduleModal.tsx#L177) function.
-    *   Post request's body:
+    *   Post request's body: 
 ```Json
 {
     "title": "test",
@@ -28,6 +28,8 @@
     ]
 }
 ```
+_**Note: The users in attendees are identified by their uuid field, not by the primary key of the user table in Supabase.**_
+In short, from `attendees: selected` you can obtain the information of all users who need to be notified for this event (the creator is not included in selected).
 
 ### 2. Frontend Initiates Request (API Client)
 
