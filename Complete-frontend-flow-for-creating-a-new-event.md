@@ -30,7 +30,7 @@
 ```
 _**Note: The users in attendees are identified by their uuid field, not by the primary key of the user table in Supabase.**_
 
-In short, from `attendees: selected` you can obtain the information of all users who need to be notified for this event (the creator is not included in selected).
+In short, from [`attendees: selected`](https://github.com/gcivil-nyu-org/team2-mon-fall25/blob/5e8c85db9bfd0877bf86b3aeb010bf1477b4b231/frontend/src/components/modals/SmartScheduleModal.tsx#L199) you can obtain the information of all users who need to be notified for this event (the creator is not included in selected).
 
 ### 2. Frontend Initiates Request (API Client)
 
