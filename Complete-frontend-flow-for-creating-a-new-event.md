@@ -29,6 +29,7 @@
 }
 ```
 _**Note: The users in attendees are identified by their uuid field, not by the primary key of the user table in Supabase.**_
+
 In short, from `attendees: selected` you can obtain the information of all users who need to be notified for this event (the creator is not included in selected).
 
 ### 2. Frontend Initiates Request (API Client)
