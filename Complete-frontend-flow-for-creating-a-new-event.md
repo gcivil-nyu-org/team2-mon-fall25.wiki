@@ -14,6 +14,20 @@
 3.  **User Confirms Booking**:
     *   User clicks on one of the recommended time slots (Slot).
     *   Triggers the [`schedule(slot)`](https://github.com/gcivil-nyu-org/team2-mon-fall25/blob/5e8c85db9bfd0877bf86b3aeb010bf1477b4b231/frontend/src/components/modals/SmartScheduleModal.tsx#L177) function.
+    *   Post request's body:
+```Json
+{
+    "title": "test",
+    "description": "Meeting with Xingyu Li",
+    "start_time": "2025-12-13T16:00:00.000Z",
+    "end_time": "2025-12-13T16:30:00.000Z",
+    "event_type": "INDIVIDUAL",
+    "location": "none",
+    "attendees": [
+        "f7dbd691-9bdf-4177-8048-880ba137759d"
+    ]
+}
+```
 
 ### 2. Frontend Initiates Request (API Client)
 
