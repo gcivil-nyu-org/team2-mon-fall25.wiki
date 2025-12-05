@@ -7,7 +7,7 @@
     *   This opens the [`SmartScheduleModal.tsx`](https://github.com/gcivil-nyu-org/team2-mon-fall25/blob/develop/frontend/src/components/modals/SmartScheduleModal.tsx) component.
 
 2.  **Get Recommended Times**:
-    *   User enters title, duration, date, and selects attendees into the Smart Schedule panel opened in the Step 1.
+    *   User enters title, duration, date, and selects attendees([Front components](https://github.com/gcivil-nyu-org/team2-mon-fall25/blob/5e8c85db9bfd0877bf86b3aeb010bf1477b4b231/frontend/src/components/modals/SmartScheduleModal.tsx#L270), people who are `selected` will be added into attendees list) into the Smart Schedule panel opened in the Step 1.
     *   Clicking "Find Best Times" triggers [`findBestTimes()`](https://github.com/gcivil-nyu-org/team2-mon-fall25/blob/5e8c85db9bfd0877bf86b3aeb010bf1477b4b231/frontend/src/components/modals/SmartScheduleModal.tsx#L113).
     *   Calls the [`getRecommendedSlots`](https://github.com/gcivil-nyu-org/team2-mon-fall25/blob/5e8c85db9bfd0877bf86b3aeb010bf1477b4b231/frontend/src/components/modals/SmartScheduleModal.tsx#L122) API to retrieve available time slots.
 
