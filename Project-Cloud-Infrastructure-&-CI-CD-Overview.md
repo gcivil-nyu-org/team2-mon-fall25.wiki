@@ -1,5 +1,3 @@
-# 💻 Project Cloud Infrastructure & CI/CD Overview
-
 This document details the architecture, deployment pipeline, and SSL configuration for the project's cloud infrastructure, which consists of a **React frontend** and a **Django backend**.
 
 ## 🚀 I. System Architecture
