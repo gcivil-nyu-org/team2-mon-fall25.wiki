@@ -30,13 +30,10 @@ A key challenge was securing communication end-to-end, specifically ensuring the
 
 The Issued ACM certificate was attached to the Elastic Beanstalk environment's **Load Balancer**.
 
-* **Load Balancer Listener:** The Load Balancer's **HTTPS (port 443)** listener was configured to use the ACM certificate.
-* **Load Balancer Rule and Instance Protocol:**
-    * **If using End-to-End Encryption (Client $\to$ LB $\to$ Instance over HTTPS):** The Load Balancer listener rule must be configured to forward traffic from port 443 to the instance's **port 443 (HTTPS)**. This requires your Django application (or its web server, like Gunicorn/Nginx) to be configured to listen for HTTPS traffic, and the ACM certificate must also be uploaded directly to Elastic Beanstalk for use by the instance.
-    * **If using Standard LB Termination (Client $\to$ LB over HTTPS, LB $\to$ Instance over HTTP):** The Load Balancer forwards traffic from port 443 to the instance's **port 80 (HTTP)**. (This is the AWS standard default).
+* **Load Balancer Listener:** The Load Balancer's **HTTPS (port 443)** listener was configured to use the ACM certificate. This is where **SSL/TLS termination** occurs.
 * **Security Groups (Crucial Detail - Based on your end-to-end setup):**
     * The Load Balancer's **Security Group** was configured to allow inbound traffic on **port 443 (HTTPS)**.
-    * The EB instances' (servers hosting Django) **Security Group** was configured to allow inbound traffic *only* from the Load Balancer on **port 443 (HTTPS)**. This configuration ensures **end-to-end security**, maintaining encryption from the client to the Django server. (You also likely had to upload the certificate to EB for the application server to use it.)
+    * The EB instances' (servers hosting Django) **Security Group** was configured to allow inbound traffic *only* from the Load Balancer on **port 443 (HTTPS)**. This configuration ensures **end-to-end security**, maintaining encryption from the client to the Django server.
 
 ### C. Frontend HTTPS & Custom Domain (CloudFront)
 
