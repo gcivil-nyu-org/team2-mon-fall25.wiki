@@ -31,9 +31,9 @@ A key challenge was securing communication end-to-end, specifically ensuring the
 The Issued ACM certificate was attached to the Elastic Beanstalk environment's **Load Balancer**.
 
 * **Load Balancer Listener:** The Load Balancer's **HTTPS (port 443)** listener was configured to use the ACM certificate. This is where **SSL/TLS termination** occurs.
-* **Security Groups (Crucial Detail - Based on your end-to-end setup):**
+* **Security Groups (Crucial Detail - Based on our end-to-end setup):**
     * The Load Balancer's **Security Group** was configured to allow inbound traffic on **port 443 (HTTPS)**.
-    * The EB instances' (servers hosting Django) **Security Group** was configured to allow inbound traffic *only* from the Load Balancer on **port 443 (HTTPS)**. This configuration ensures **end-to-end security**, maintaining encryption from the client to the Django server.
+    * The EB instances' (servers hosting Django) **Security Group** was also configured to allow inbound traffic on **port 443 (HTTPS)**. This configuration ensures **end-to-end security**, maintaining encryption from the client to the Django server. This was a real challenge for us to figure out.
 
 ### C. Frontend HTTPS & Custom Domain (CloudFront)
 
